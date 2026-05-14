@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.*
+!/.env.example
+
+# Data - private
+data/private/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# Java
+target/
+*.class
+*.jar
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+
+# DB
+*.sqlite3
