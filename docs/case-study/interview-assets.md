@@ -23,6 +23,24 @@ V1 不做，留到 V1.5。
 
 ---
 
+## 003 · 技术栈选型：Python + FastAPI + pgvector，Java 放 BFF 层
+
+**背景：**
+我有 Java 后端基础，但 AI 服务选择了 Python。
+
+**决策：**
+AI Service 用 Python + FastAPI + PostgreSQL + pgvector，Java Spring Boot 只做 BFF 层（Week 6+）。
+
+**理由：**
+- Python 是 AI/ML 生态标配，LLM 调用、向量检索、eval 工具链都在这里
+- pgvector 是 PostgreSQL 扩展，V1 数据量小（100-200道题）完全够用，不需要单独部署向量数据库，复杂度低
+- Java 放 BFF 展示跨栈能力，比纯 Python 或纯 Java 更有区分度
+
+**面试怎么说：**
+> "AI service 选 Python 是因为生态优势，Java 我没有放弃，而是用在 BFF 层做企业后端集成。这样 Python 负责 AI pipeline，Java 负责鉴权、聚合、稳定接口，两个技术栈各司其职。"
+
+---
+
 ## 002 · V1 是 RAG + 规则流水线，不是完整 Agent，但架构是 Harness
 
 **背景：**
